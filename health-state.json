@@ -66,23 +66,23 @@
     },
     "api.music.lerd.dpdns.org": {
       "consecutive_failures": 0,
-      "last_status": "可用"
+      "last_status": "异常"
     },
     "api.nki.pw": {
-      "consecutive_failures": 0,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_status": "异常"
     },
     "api.vkeys.cn": {
       "consecutive_failures": 0,
       "last_status": "可用"
     },
     "api.vsaa.cn": {
-      "consecutive_failures": 1,
-      "last_status": "异常"
-    },
-    "api.xcvts.cn": {
       "consecutive_failures": 0,
       "last_status": "可用"
+    },
+    "api.xcvts.cn": {
+      "consecutive_failures": 1,
+      "last_status": "异常"
     },
     "api.xinghai-backend.cn": {
       "consecutive_failures": 2,
@@ -118,7 +118,7 @@
     },
     "cyapi.top": {
       "consecutive_failures": 0,
-      "last_status": "可用"
+      "last_status": "异常"
     },
     "dl.stream.qqmusic.qq.com": {
       "consecutive_failures": 0,
@@ -283,16 +283,16 @@
     "flower": "失效",
     "grass": "失效",
     "helloworld": "可用",
-    "huanyin": "可用",
+    "huanyin": "异常",
     "huibq": "失效",
     "hyw": "可用",
     "ikun": "失效",
     "jiexiang": "可用",
-    "juhe": "可用",
+    "juhe": "异常",
     "lx": "可用",
     "qdy": "可用",
     "xinghai": "可用",
     "yuningxi": "可用"
   },
-  "updated_at": "2026-12-09 10:17"
+  "updated_at": "2026-12-10 14:34"
 }
